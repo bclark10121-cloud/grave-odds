@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-11-28 (0.5.0). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
+Updated 2026-11-28 (0.5.1). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
 
 ## Done
+
+- 0.5.1 (2026-11-28): monster stances. Enrage +25%, standing shield, minion bar, none in fights 1 to 4. The preview shows the trigger hand's strike.
 
 - 0.5.0 (2026-11-28): attacks and defense. Suit jobs set C, strikes doubled, the omen row (strike, heavy, guard, curse), block shield on the hero bar, the four-number preview, Leech Jar heals on a kill, Compact default card size.
 
@@ -40,7 +42,7 @@ BC, 8:20 PM: one feature per release, Light and Milestone releases, preview drop
 | 2 | Gate 1 | | BC's 10-run fun check |
 | 3 | 0.4.7 | Light | Painted win moment (Nano Banana art: Slain banner, light burst, shards, embers, crack overlays). Plus the one release script. Plus the fix for "Charms held: none yet" printing one letter per line . Shipped 2026-11-28 |
 | 4 | 0.5.0 Blows and wards | Light | Suit jobs, monster attacks, omen row, boss omen, defensive charms, light sting retune. Shipped 2026-11-28 |
-| 5 | 0.5.1 Stances | Light | Monster stances. BC's picks (2026-11-28, 10:17 AM): E1 Enrage +25% strikes below half health, G1 standing shield below 70% for 2 hands, S1 minion bar below 60%. Rules on branch `gravehand-0.5.1-options` |
+| 5 | 0.5.1 Stances | Light | Monster stances. BC's picks (2026-11-28, 10:17 AM): E1 Enrage +25% strikes below half health, G1 standing shield below 70% for 2 hands, S1 minion bar below 60%. Rules on branch `gravehand-0.5.1-options`. Shipped 2026-11-28 |
 | 6 | 0.5.2 Boss phases | Milestone | Boss phases. BC's pick: P3, the boss heals 20% once at half health and swaps its twist |
 | 7 | 0.5.3 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), sideways panel with charm names, charm display redesign (picture and description wherever charms show as plain text), town art, drag to reorder, Culling Fire, Tithe box, Weigh scale |
 | 8 | 0.5.4 Deck and story | Milestone | Purge shrine, cursed cards, light lore, story events between rooms, button mapper upgrade |
@@ -59,7 +61,7 @@ New ideas go to the backlog below. This order changes only when BC says so.
 
 - BC plays 0.4.6 for the fun check (Gate 1): 10 full runs. After each run, tap Copy run summary and paste it in chat with three answers: where it dragged, where it felt unfair, whether you wanted another run right away. Gate 1 passes if you would start an 11th.
 - 0.4.7 shipped 2026-11-28 without the 10 run notes (BC: "move on to the next release"). The fun check notes still feed 0.5.x.
-- 0.5.0 shipped 2026-11-28. Next: 0.5.1 Stances (lane6, BC's picks E1, G1, S1) and 0.5.3 charm display (lane8, layout C, Pro frames) in parallel. 0.5.3 Sins and Virtues waits on BC's picks: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-sins-virtues/
+- 0.5.1 shipped 2026-11-28. Next: 0.5.2 boss phases (P3) and 0.5.3 charm display (built on lane8: strips, Pro frames and pane, new 320 px medallions). 0.5.3 Sins and Virtues waits on BC's picks: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-sins-virtues/
 - Small items from the 0.4.6 fresh review (not asked for yet, BC decides):
   - Any input, mouse motion included, restarts the run clock after the window loses focus.
   - A panel's first button gets focus a few frames before the panel shows, so a fast A can press a button you cannot see yet.
