@@ -1,6 +1,6 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-11-28 (0.5.1). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
+Updated 2026-11-28, 2:45 PM (0.5.1 live, 0.5.2 in build, 0.5.3 Town and spoils picked). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
 
 ## Done
 
@@ -43,14 +43,16 @@ BC, 8:20 PM: one feature per release, Light and Milestone releases, preview drop
 | 3 | 0.4.7 | Light | Painted win moment (Nano Banana art: Slain banner, light burst, shards, embers, crack overlays). Plus the one release script. Plus the fix for "Charms held: none yet" printing one letter per line . Shipped 2026-11-28 |
 | 4 | 0.5.0 Blows and wards | Light | Suit jobs, monster attacks, omen row, boss omen, defensive charms, light sting retune. Shipped 2026-11-28 |
 | 5 | 0.5.1 Stances | Light | Monster stances. BC's picks (2026-11-28, 10:17 AM): E1 Enrage +25% strikes below half health, G1 standing shield below 70% for 2 hands, S1 minion bar below 60%. Rules on branch `gravehand-0.5.1-options`. Shipped 2026-11-28 |
-| 6 | 0.5.2 Boss phases | Milestone | Boss phases. BC's pick: P3, the boss heals 20% once at half health and swaps its twist |
-| 7 | 0.5.3 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), sideways panel with charm names, charm display redesign (picture and description wherever charms show as plain text), town art, drag to reorder, Culling Fire, Tithe box, Weigh scale |
-| 8 | 0.5.4 Deck and story | Milestone | Purge shrine, cursed cards, light lore, story events between rooms, button mapper upgrade |
-| 9 | 0.6.0 Builds | Light | Status effects (Burn, Frost, Rust, Hex), Echo, Reserve slot, card marks (Gilded, Cracked, Haunted, Blessed), elite marks, Dread powers, gear sets, charm kin bonuses |
-| 10 | 0.6.1 to 0.7.1 | Milestone at 0.7.1 | Balance, replay (Ember Rungs, run recap, endless), unlocks and tutorial, wager doors, map keys, Familiar card. First closed test at 0.7.1 |
-| 11 | 0.8.0 to 0.9.1 | Milestone at 0.9.1 | Second and third decks, rival bosses, floors 4 and 5, daily seed, trials, Quick Delve, card etching |
-| 12 | 0.9.2 Phone pass | Milestone | Four layouts (touch and controller, upright and sideways), no empty space on every screen, multi-monster fights, better animated start screen, one-hand portrait, foldables, Retroid, color-blind suits |
-| 13 | 0.9.3 to 1.0 | Milestone | Store candidate, release candidate with the full end-to-end run, launch |
+| 6 | 0.5.2 Boss phases | Milestone | Boss phases. BC's pick: P3, the boss heals once at half health and swaps its twist. Heal by floor (BC, 2026-11-28, 2:33 and 2:41 PM): the Ossuary King 10%, the Tollkeeper 15%, the Carrion Clock 20% (was 20% on every boss) |
+| 7 | 0.5.3 Sideways pass | Light | Sideways fight layout: the monster card in the center, a smaller damage panel on the left, a wider right panel with charm and gear names (BC, 2026-11-27, 7:25 PM). The win moment (Slain banner and damage box) centered and bigger. The sideways map redesigned to fill the screen, from a decision page. BC, 2026-11-28, 5:08 to 5:12 PM: "this needs to be in the center and bigger instead of the far left", picked its own release right after 0.5.2 and a decision page first for the map |
+| 8 | 0.5.4 Town and spoils | Light | Tallowgate and the rewards after a fight redesigned with picture cards (BC, 2:14 PM, picks 2:33 PM, see the section below), plus the rest alcove, the shrine and the treasure room in the same style (BC, 5:12 PM: "Still lots of text boxes ... more images to go along with text"). The charm strips, town art. Plan: `PLAN_0.5.3.md` (written as 0.5.3) |
+| 9 | 0.5.5 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), drag to reorder, Culling Fire, Tithe box, Weigh scale |
+| 10 | 0.5.6 Deck and story | Milestone | Purge shrine, cursed cards, light lore, story events between rooms, button mapper upgrade |
+| 11 | 0.6.0 Builds | Light | Status effects (Burn, Frost, Rust, Hex), Echo, Reserve slot, card marks (Gilded, Cracked, Haunted, Blessed), elite marks, Dread powers, gear sets, charm kin bonuses |
+| 12 | 0.6.1 to 0.7.1 | Milestone at 0.7.1 | Balance, replay (Ember Rungs, run recap, endless), unlocks and tutorial, wager doors, map keys, Familiar card. First closed test at 0.7.1 |
+| 13 | 0.8.0 to 0.9.1 | Milestone at 0.9.1 | Second and third decks, rival bosses, floors 4 and 5, daily seed, trials, Quick Delve, card etching |
+| 14 | 0.9.2 Phone pass | Milestone | Four layouts (touch and controller, upright and sideways), no empty space on every screen, multi-monster fights, better animated start screen, one-hand portrait, foldables, Retroid, color-blind suits |
+| 15 | 0.9.3 to 1.0 | Milestone | Store candidate, release candidate with the full end-to-end run, launch |
 | Later | After Gate 3 | | Paid packs or paid cosmetics, only if the store model calls for it |
 
 Ideas that later split further (0.5.3 and 0.6.0 hold several features) get split when their plan is written, with BC's okay.
@@ -61,7 +63,25 @@ New ideas go to the backlog below. This order changes only when BC says so.
 
 - BC plays 0.4.6 for the fun check (Gate 1): 10 full runs. After each run, tap Copy run summary and paste it in chat with three answers: where it dragged, where it felt unfair, whether you wanted another run right away. Gate 1 passes if you would start an 11th.
 - 0.4.7 shipped 2026-11-28 without the 10 run notes (BC: "move on to the next release"). The fun check notes still feed 0.5.x.
-- 0.5.1 shipped 2026-11-28. Next: 0.5.2 boss phases (P3) and 0.5.3 charm display (built on lane8: strips, Pro frames and pane, new 320 px medallions). 0.5.3 Sins and Virtues waits on BC's picks: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-sins-virtues/
+- 0.5.1 shipped 2026-11-28. Next: 0.5.2 boss phases (P3), then 0.5.3 Town and spoils (BC, 2:18 PM). Sins and Virtues (now 0.5.4) waits on BC's picks: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-sins-virtues/
+- Charm strips: the build on branch `lane8` never reached GitHub (checked 2026-11-28, 2:08 PM: no `lane8` on the remote, no strip code or brief on main). The art is on main in `art_src/nb_pro/charm_ui/` (strip bar, open strip, focus glow, tall pane frame, four medallion sheets). BC, 2:18 PM: "Rebuild it here". It is rebuilt with 0.5.3.
+- BC's play notes of 2026-11-28, 2:14 PM: `playtests/2026-11-28.md`. Ranked fix list there.
+- 0.5.2 in build on branch `gravehand-0.5.2` (brief `P19_BRIEF.md`). Bot runs with P3 at 20% on every boss (150 per difficulty): Candlelight 95.3% to 91.3%, Dusk 64.7% to 56.7%, Midnight 32.7% to 28.7%, Midnight deaths to the floor 1 boss 17 to 30. BC then picked the heal by floor (10%, 15%, 20%). Bot runs on that pick before it ships.
+- BC, 2026-11-28, 2:33 PM: "yes to clone for signing key" (game-signing, for the 0.5.2 APK). 2:41 PM: yes to accepting the Android SDK licence in the new workspace.
+- 0.5.2 fresh review (G7.14, 2026-11-28): one must fix (a new array per frame for the Rallies mark) and six should fix items (a rally left over after Title and Continue, per-frame lookups and a per-frame string, tests for 4x speed, skip, Large text and a blocking trigger hand, the "Boss phase now" tester tool changing an old run). All sent back to the builder. Bot runs on the heal by floor: Candlelight 92.0%, Dusk 59.3%, Midnight 31.3%. With phases off the 0.5.2 code plays 150 Dusk runs the same as 0.5.1, run for run.
+- Small items from the 0.5.2 review and look (not asked for yet, BC decides):
+  - Upright, the boss card resizes in the middle of the rally when the old rule is two lines and the new one is one.
+  - At 844x390 with Text size Large the half tick on the boss bar is small.
+  - With Text size Large upright, the Tollkeeper's trigger preview text runs close to "Discards left".
+  - A boss's heal and new rule are read from data at the phase, not copied when the run starts. A later data change would reach runs in progress.
+  - Older per-frame arrays in `play.gd` (about lines 3722 and 4838), outside 0.5.2.
+- BC, 2026-11-28, 3:46 PM: "ok to proceed" on the four town pictures as approved art (`art_src/reference/README.md`). 4:06 PM: "go forward with your suggestions": the toast, low bong and buzz at the start of a rally stay, and the review fixes go ahead.
+- 0.5.3 first build brief: `P20_BRIEF.md` (Take one prize rules, switch off). It starts after 0.5.2 is released.
+- BC's play notes of 2026-11-28, 5:08 to 5:12 PM (handheld, sideways): `playtests/2026-11-28.md`, second session. The sideways win moment sits far left and small. The sideways map wastes the sides. The town, Smith, gear reward and rest alcove are still text boxes.
+- Sideways map, BC's picks (decision page, 5:17 PM): "Sideways map layout: Map across the whole width. Room names on the map: Only the next rooms and the boss." Page: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-sideways-map/ Brief `P27_BRIEF.md`, after P26.
+- Thumbstick bug (BC, 5:13 PM): the left stick flies through the cards, the D-pad moves one. Fixed in 0.5.2 before release (G3.5).
+- Town and spoils is now 0.5.4 (its plan file keeps the name `PLAN_0.5.3.md`, helper branches `gh053-*`).
+- 0.5.3 plan: `PLAN_0.5.3.md`. Art request `grave-odds_town_pro` sent (4 Pro pictures, about $0.54).
 - Small items from the 0.4.6 fresh review (not asked for yet, BC decides):
   - Any input, mouse motion included, restarts the run clock after the window loses focus.
   - A panel's first button gets focus a few frames before the panel shows, so a fast A can press a button you cannot see yet.
@@ -199,6 +219,18 @@ BC asked: "what are other turn based or card elements to add to the game". Ideas
 - Steps: decision page with options for each piece (G0.16), art through `tools/nano_banana.py` and the art_requests workflow (G8.8, model per BC), then the build. About 2 to 3 hours.
 - Real video clips per monster (Higgsfield or a Google video model) stay out of the game: size, upkeep per monster, speed and skip sync. Kept as an idea for the trailer and the store clip.
 
+## Town and rewards redesign (BC, 2026-11-28, 2:14 PM. Planned for 0.5.3 at BC's pick, 2:18 PM)
+
+- BC, with 15 photos from a handheld held sideways: "Played a round and all these popped up after winning a round. I don't like this, we need to redo this, way too much to go through until I finally found go deeper. This needs to be redesigned."
+- Today, after a boss: three reward panels in a row (`run.gd` offers: gear, then charm, then rite), then Tallowgate (`play.gd` `_show_town`): one text panel with five buttons (The Smith: gear, The Mender: healing, The Curio Stall: charms, The Chapel: rites and burning cards, Go deeper) and a text list behind each shop. The Smith shows up to three gear lines, four sealed crates, restock and Back to the square, and scrolls. The Chapel shows two rites and six burn rows. Only the charm tiles have pictures. The panel uses about 40% of a wide screen.
+- BC's picks (question card, 2:18 PM). Scope: the town plus the rewards after a fight. When: right after 0.5.2, as its own release. Pain points, all four: too many screens in a row, walls of text with no pictures, Go deeper is hard to find, too much empty screen.
+- Goals: Go deeper always on screen and one press away. The whole town on one screen, full width, upright and sideways. A picture for everything on offer. The rewards after a fight on one screen. No title or Back button behind a scroll.
+- Ties in: the charm display redesign (strips, below), the sideways charm names panel, town art, and "we want to reduce empty space" (BC, 2026-11-27). The map, shrine and rest screens stay with the 0.9.2 Phone pass.
+- Decision page: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-town-and-spoils/ BC's picks (pasted 2:33 PM): "Tallowgate layout: Stall tabs with big picture cards. Rewards after a fight: Take one prize. Go deeper: Pinned, plus a Y shortcut. Gear cards: Side by side with what you wear. The Chapel: burning a card: Your six lowest, as real cards. Art for the town: Nano Banana Pro."
+- Follow-up picks (question card, 2:41 PM): Take one prize applies to every fight with two or more rewards (boss 1 of 3, elite 1 of 2, a normal fight with two rewards 1 of 2). Balance: bot runs first, then BC picks the offset from a number table.
+- Take one prize is a rule change (less loot per run). It ships behind a data switch with the bot runs done first.
+- Plan and pieces: `PLAN_0.5.3.md`.
+
 ## Charm display redesign (BC, 2026-11-27, 9:31 PM. Planned for 0.5.3 at BC's pick, 9:36 PM)
 
 - BC, on two 0.4.6 screenshots of Choose a charm: "we need to display the charms and a description better than how it displays today in just text. Add a cool image and description to it." Then, 9:32 PM: "maybe this being redesigned in a future release just calling it out that I don't like it currently."
@@ -218,7 +250,7 @@ BC asked: "what are other turn based or card elements to add to the game". Ideas
 - Today: scene A, the rose window (BC's pick 2026-11-21). The window breathes, the skull's eyes glow, a card lifts off the altar, candles and embers. Known issue: the key hint overlaps the altar cards when upright (a kit fix, proposed for `common/`).
 - Next step: a decision page with moving previews of two or three richer start screens, BC picks, then build. Fits well before the store candidate (G13), since the start screen shows in the store clip.
 
-## Card packs with Sins and Virtues: planned for 0.5.3 (was 0.5.1 before the 0.5.0 split on 2026-11-27, 8:20 PM. BC, 4:49 PM: "move them to the following release instead", after 0.5.0)
+## Card packs with Sins and Virtues: planned for 0.5.4 (0.5.3 until 2026-11-28, 2:18 PM, when BC put the town and rewards redesign first. Was 0.5.1 before the 0.5.0 split on 2026-11-27, 8:20 PM. BC, 4:49 PM: "move them to the following release instead", after 0.5.0)
 
 BC: added to the backlog only. The current release order stays as is.
 
