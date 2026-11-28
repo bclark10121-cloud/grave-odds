@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-11-27 (0.4.6). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
+Updated 2026-11-28 (0.4.7). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
 
 ## Done
+
+- 0.4.7 (2026-11-28): the painted win moment (gold ribbon Slain banner, gold sunburst, three crack webs, painted jewel shards, embers, Nano Banana Pro art). Fixes: "Charms held: none yet" printed one letter per line, panels take no input until shown, mouse motion and the wheel no longer restart the run clock, the hint pill and cursor ring follow the device. New: `tools/release.py`. From this release Grave Odds ships Android only (override 8).
 
 - 0.4.6 (2026-11-27): the fun check build. Card size setting (Compact, Auto, Large), buttons beside the hand on wide screens, a hidden run clock with a run summary and Copy run summary on the run end screen, Xbox badges and key caps on the fight buttons, a 6 s win moment (cracks, the monster's glass shatters, Slain banner, damage and overkill count-up, skip with a tap or A), the seven readability fixes from the 0.4.4 look check and old save samples in the test gate.
 
@@ -34,11 +36,11 @@ BC, 8:20 PM: one feature per release, Light and Milestone releases, preview drop
 |---|---|---|---|
 | 1 | 0.4.6 | Milestone | Card size, buttons beside the hand, run clock and Copy run summary, Xbox badges, 6 s win moment with the flare on the monster. Shipped 2026-11-27 |
 | 2 | Gate 1 | | BC's 10-run fun check |
-| 3 | 0.4.7 | Light | Painted win moment (Nano Banana art: Slain banner, light burst, shards, embers, crack overlays). Plus the one release script |
+| 3 | 0.4.7 | Light | Painted win moment (Nano Banana art: Slain banner, light burst, shards, embers, crack overlays). Plus the one release script. Plus the fix for "Charms held: none yet" printing one letter per line . Shipped 2026-11-28 |
 | 4 | 0.5.0 Blows and wards | Light | Suit jobs, monster attacks, omen row, boss omen, defensive charms, light sting retune |
 | 5 | 0.5.1 Stances | Light | Monster stances (Guard, Enrage, Summon) |
 | 6 | 0.5.2 Boss phases | Milestone | Boss phases |
-| 7 | 0.5.3 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), sideways panel with charm names, town art, drag to reorder, Culling Fire, Tithe box, Weigh scale |
+| 7 | 0.5.3 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), sideways panel with charm names, charm display redesign (picture and description wherever charms show as plain text), town art, drag to reorder, Culling Fire, Tithe box, Weigh scale |
 | 8 | 0.5.4 Deck and story | Milestone | Purge shrine, cursed cards, light lore, story events between rooms, button mapper upgrade |
 | 9 | 0.6.0 Builds | Light | Status effects (Burn, Frost, Rust, Hex), Echo, Reserve slot, card marks (Gilded, Cracked, Haunted, Blessed), elite marks, Dread powers, gear sets, charm kin bonuses |
 | 10 | 0.6.1 to 0.7.1 | Milestone at 0.7.1 | Balance, replay (Ember Rungs, run recap, endless), unlocks and tutorial, wager doors, map keys, Familiar card. First closed test at 0.7.1 |
@@ -54,7 +56,8 @@ New ideas go to the backlog below. This order changes only when BC says so.
 ## Now
 
 - BC plays 0.4.6 for the fun check (Gate 1): 10 full runs. After each run, tap Copy run summary and paste it in chat with three answers: where it dragged, where it felt unfair, whether you wanted another run right away. Gate 1 passes if you would start an 11th.
-- Then 0.4.7, the painted win moment, starting with a decision page.
+- 0.4.7 shipped 2026-11-28 without the 10 run notes (BC: "move on to the next release"). The fun check notes still feed 0.5.x.
+- Next: 0.5.0 attacks. Rules built on branch `gravehand-0.5.0-rules` (switches off). Waits on BC's picks: https://bclark10121-cloud.github.io/bc-decisions/2026-11-27-grave-odds-0-5-0-numbers/
 - Small items from the 0.4.6 fresh review (not asked for yet, BC decides):
   - Any input, mouse motion included, restarts the run clock after the window loses focus.
   - A panel's first button gets focus a few frames before the panel shows, so a fast A can press a button you cannot see yet.
@@ -191,6 +194,19 @@ BC asked: "what are other turn based or card elements to add to the game". Ideas
 - Pieces: a painted stained glass "Slain" banner, a light burst behind the breaking monster, painted glass shard and ember sprites, a cracked glass overlay per monster.
 - Steps: decision page with options for each piece (G0.16), art through `tools/nano_banana.py` and the art_requests workflow (G8.8, model per BC), then the build. About 2 to 3 hours.
 - Real video clips per monster (Higgsfield or a Google video model) stay out of the game: size, upkeep per monster, speed and skip sync. Kept as an idea for the trailer and the store clip.
+
+## Charm display redesign (BC, 2026-11-27, 9:31 PM. Planned for 0.5.3 at BC's pick, 9:36 PM)
+
+- BC, on two 0.4.6 screenshots of Choose a charm: "we need to display the charms and a description better than how it displays today in just text. Add a cool image and description to it." Then, 9:32 PM: "maybe this being redesigned in a future release just calling it out that I don't like it currently."
+- Today, charms show as plain text in three places: the Charms held row on Choose a charm, the Curio Stall and the replace panel (a 40 px medallion and a name, no description, or the words "none yet"), Menu > Charms and gear (a text button per charm) and the panel that opens when you tap a charm slot in a fight (text only, no picture).
+- Not on the roadmap before this note. The nearest planned work is the sideways fight panel with charm names (0.5.3).
+- Starts with a decision page (G0.16). BC picked 0.5.3 (2026-11-27, 9:36 PM), with the sideways charm names panel and Sins and Virtues, so charms get one pass.
+- BC's picks (decision page, 2026-11-28, 9:09 AM): layout C, compact strips that open on focus (sideways a list plus a detail pane), description on a controller on focus only, painted frames (Nano Banana, samples in `art_src/nb21/charm_ui/samples/`). Page: https://bclark10121-cloud.github.io/bc-decisions/2026-11-28-grave-odds-charm-display/ Build notes: repaint the charm medallions at 320 px or more (today 160 px), LB and RB or hold and drag to reorder, charm names beside the medallions in the sideways fight strip.
+- Separate from the bug below, which is fixed in 0.4.7.
+
+## 0.4.7 bug: "Charms held: none yet" prints one letter per line (BC, 2026-11-27, 9:31 PM)
+
+- With no charms held, the line prints down the middle of the Choose a charm panel, one letter per line. Sideways it pushes the three tiles off the panel. Brief: `P8_BRIEF.md`.
 
 ## Better start screen (BC, 2026-11-27, 4:43 PM, not scheduled)
 
