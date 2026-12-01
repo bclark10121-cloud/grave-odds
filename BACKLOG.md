@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-11-28, 2:45 PM (0.5.1 live, 0.5.2 in build, 0.5.3 Town and spoils picked). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
+Updated 2026-11-30 (0.5.4 New look released: the fight screen in the version 3 look and the new deck. Next: BC's Gate 1, then the map in the new look). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
 
 ## Done
+
+- 0.5.4 (2026-11-30): New look. The fight screen in BC's version 3 look both ways, the new deck (v3 faces, dark steel spades), a bigger monster portrait on every screen, one top row on phone upright, the 0.5.3 sideways map. Fixes: a continued run drew the old deck, controller focus after the Menu, edited saves clamped to real play.
 
 - 0.5.1 (2026-11-28): monster stances. Enrage +25%, standing shield, minion bar, none in fights 1 to 4. The preview shows the trigger hand's strike.
 
@@ -32,9 +34,9 @@ Updated 2026-11-28, 2:45 PM (0.5.1 live, 0.5.2 in build, 0.5.3 Town and spoils p
 
 - 0.1.0 Gray box fight (2026-11-21): the day one shell, three fights in a row in the Crypt (Crypt Rat, Bone Warden, Lantern Wight), poker hands scored as Force x Fury, damage preview, the monster's next strike shown, free discards, sort by rank or suit, heal 10 after a win, a lost fight ends the run, Candlelight, Dusk and Midnight, ten achievements and six stats, score and best, four-color deck, best hand hint, title font Grenze Gotisch, chant on the start screen and Crypt in fights, upright and sideways, Xbox controller, Android back button.
 
-## Release order (BC approved 2026-11-27, 7:11 PM. Split and Light or Milestone added 8:20 PM)
+## Release order (BC picked 2026-11-29, 9:08 AM on the plan and new look page. Before: approved 2026-11-27, 7:11 PM)
 
-BC, 8:20 PM: one feature per release, Light and Milestone releases, preview drops and polish later (see "Faster releases" in `CLAUDE.md`). 0.5.0 was split into three releases, so the later 0.5 releases moved up two numbers. Nothing changed order.
+BC, 2026-11-29, 9:08 AM: "Release order after 0.5.3: A, New look first". Page: https://bclark10121-cloud.github.io/bc-decisions/2026-11-29-grave-odds-plan-and-new-look/ Review: `docs/reviews/2026-11-28_design_review.md`. The 2026-11-27 speed-ups stay: one feature per release, Light and Milestone releases, preview drops and polish later (see "Faster releases" in `CLAUDE.md`). A release with no type yet gets it when its plan is written.
 
 | # | Release | Type | What's in it |
 |---|---|---|---|
@@ -44,22 +46,56 @@ BC, 8:20 PM: one feature per release, Light and Milestone releases, preview drop
 | 4 | 0.5.0 Blows and wards | Light | Suit jobs, monster attacks, omen row, boss omen, defensive charms, light sting retune. Shipped 2026-11-28 |
 | 5 | 0.5.1 Stances | Light | Monster stances. BC's picks (2026-11-28, 10:17 AM): E1 Enrage +25% strikes below half health, G1 standing shield below 70% for 2 hands, S1 minion bar below 60%. Rules on branch `gravehand-0.5.1-options`. Shipped 2026-11-28 |
 | 6 | 0.5.2 Boss phases | Milestone | Boss phases. BC's pick: P3, the boss heals once at half health and swaps its twist. Heal by floor (BC, 2026-11-28, 2:33 and 2:41 PM): the Ossuary King 10%, the Tollkeeper 15%, the Carrion Clock 20% (was 20% on every boss) |
-| 7 | 0.5.3 Sideways pass | Light | Sideways fight layout: the monster card in the center, a smaller damage panel on the left, a wider right panel with charm and gear names (BC, 2026-11-27, 7:25 PM). The win moment (Slain banner and damage box) centered and bigger. The sideways map redesigned to fill the screen, from a decision page. BC, 2026-11-28, 5:08 to 5:12 PM: "this needs to be in the center and bigger instead of the far left", picked its own release right after 0.5.2 and a decision page first for the map |
-| 8 | 0.5.4 Town and spoils | Light | Tallowgate and the rewards after a fight redesigned with picture cards (BC, 2:14 PM, picks 2:33 PM, see the section below), plus the rest alcove, the shrine and the treasure room in the same style (BC, 5:12 PM: "Still lots of text boxes ... more images to go along with text"). The charm strips, town art. Plan: `PLAN_0.5.3.md` (written as 0.5.3) |
-| 9 | 0.5.5 | Light | Sins and Virtues cards, earned card packs (Votive, Reliquary, Sepulchre), drag to reorder, Culling Fire, Tithe box, Weigh scale |
-| 10 | 0.5.6 Deck and story | Milestone | Purge shrine, cursed cards, light lore, story events between rooms, button mapper upgrade |
-| 11 | 0.6.0 Builds | Light | Status effects (Burn, Frost, Rust, Hex), Echo, Reserve slot, card marks (Gilded, Cracked, Haunted, Blessed), elite marks, Dread powers, gear sets, charm kin bonuses |
-| 12 | 0.6.1 to 0.7.1 | Milestone at 0.7.1 | Balance, replay (Ember Rungs, run recap, endless), unlocks and tutorial, wager doors, map keys, Familiar card. First closed test at 0.7.1 |
-| 13 | 0.8.0 to 0.9.1 | Milestone at 0.9.1 | Second and third decks, rival bosses, floors 4 and 5, daily seed, trials, Quick Delve, card etching |
-| 14 | 0.9.2 Phone pass | Milestone | Four layouts (touch and controller, upright and sideways), no empty space on every screen, multi-monster fights, better animated start screen, one-hand portrait, foldables, Retroid, color-blind suits |
-| 15 | 0.9.3 to 1.0 | Milestone | Store candidate, release candidate with the full end-to-end run, launch |
+| 7 | 0.5.3 Sideways pass | Preview only | Sideways fight layout: the monster card in the center, a smaller damage panel on the left, a wider right panel with charm and gear names (BC, 2026-11-27, 7:25 PM). The win moment (Slain banner and damage box) centered and bigger. The sideways map redesigned to fill the screen, from a decision page. BC, 2026-11-28, 5:08 to 5:12 PM: "this needs to be in the center and bigger instead of the far left", picked its own release right after 0.5.2 and a decision page first for the map  Not released: BC, 2026-11-29, 11:20 AM: "lets end all current tests since we are changing the ui anyway", then picked "Skip the release". The preview (browser build and test APK, version 0.5.3, code 16) is in the page repo under `docs/preview/`. The work is on branch `gravehand-0.5.3` and rolls into 0.5.4. Test record: `docs/reviews/2026-11-29_0.5.3_preview_test_record.md` on that branch |
+| 8 | Gate 1 | | BC's 10-run fun check on the next playable release, now 0.5.4 (BC, 2026-11-29: "After the next playable release". 0.5.3 was not released). Run times feed the run length target |
+| 9 | 0.5.4 New look | Milestone | Shipped 2026-12-01: the fight screen and the new deck. The map in the new look (P34) moves to the next release. Target: BC's version 3 mock-ups of 2026-11-29, 11:03 AM (`art_src/reference/ui_target/bc_gemini_v3_*`), which replace parts of the line below: medallion columns with names in place of the scroll, two rows of four upright and a fan sideways, Xbox badges in the sideways style. BC confirmed version 3 as the build target on 2026-11-29, 11:29 AM. Fight screen first, both ways. Plan: `PLAN_0.5.4.md`. Carries the 0.5.3 sideways map. Before: BC's two Gemini mock-ups as the target (`art_src/reference/ui_target/`). The size-class layout system (phone upright, phone sideways, tablet upright, tablet sideways, handheld), safe areas, touch target tokens. The new fight screen: painted fight hall, arched monster frame, health orb only, parchment scroll with names where there is room, carved damage plate plus the chunk on the monster's health bar, fanned hand upright, carved buttons, the animations. Art on Nano Banana Pro. The win moment refit to the arch frame. A decision page first for the painted parts |
+| 10 | 0.5.5 Fight screen fixes | Light | BC, 2026-12-01, about 10:05 AM, after picking the short gate for 0.5.4: (1) the two rows of four cards sit exactly one above the other (no offset), with the deck to the right, centered between the two rows, so the hand looks symmetrical. (2) Every controller badge (A, B, X, Y, LB, RB) sits on the right side of its pill, the same place on every button. Today Y sits on the left of Discard, X under the right end of Play Hand and LB RB inside Sort. Ship within a day, then BC looks for more changes |
+| 10b | 0.5.6 Town and spoils | | Built in the new look. Spoils screen with Take one prize (better prizes plus gold), Tallowgate stall tabs, the rest alcove, the shrine and the treasure room, Chapel burn. Plan: `PLAN_0.5.3.md`. Branches `gh053-p20` (rules, off) and `gh053-p25` (art). The charm strips (P24) are replaced by the scroll |
+| 11 | 0.5.7 Every hand a bet | | Fights of about 4 hands, discards and the late ramp retuned, stances from fight 3, a trigger mark on the monster health bar, harder rows 2 and 4, Tallow Candle, Matched Set and Thorned Crown fixes. Bot runs set the numbers |
+| 12 | 0.5.8 Builds | | Five archetypes (Pair Cult, Suit Devotion, Martyr, Hoard, Ashen): about 10 new charms keyed to hand types, suits, gold and discards, charms that grow in a run, kin bonuses, one boss rule per archetype, per-charm win rates in the sim readout |
+| 13 | 0.5.9 The grind | | Midnight opens after a Dusk win, Ember Rungs 1 to 4, the Reliquary, charm unlocks: start with 12, unlock 8 from goals (override 9, G4.20) |
+| 14 | 0.6.0 Deck and marks | | The Pyre (one tool for Chapel burn, Culling Fire and the Purge shrine: burn or copy a card, cleanse cursed cards). Sins and Virtues as their own cards played in the hand, the one card-modifier system: card marks fold into them and the three Virtues that repeat suit jobs get new jobs. Card packs (Votive, Reliquary, Sepulchre) as a Take one prize opened on the spoils screen, with the opening animation. Cursed cards, Tithe box |
+| 15 | 0.6.1 Balance | | 1,000 bot runs, the run length target of 15 to 20 minutes (BC, 2026-11-29. Was 25 to 35), BC's 10-run recheck |
+| 16 | 0.7.0 to 0.7.1 | Milestone at 0.7.1 | Ember Rungs 5 to 8, run recap, daily seed, story events with light lore, tutorial. First closed test at 0.7.1 |
+| 17 | 0.8.0 to 0.9.1 | Milestone at 0.9.1 | Second and third decks, rival bosses, floors 4 and 5, trials, Quick Delve, status effects (Burn, Frost, Rust, Hex), Dread powers, wager doors, map keys, Familiar card, drag to reorder, button mapper upgrade. Each gets placed when its plan is written |
+| 18 | 0.9.2 Phone pass | Milestone | What the new look leaves: touch and controller layouts as token sets, better animated start screen, one-hand portrait, foldables, Retroid, color-blind suits |
+| 19 | 0.9.3 to 1.0 | Milestone | Store candidate, release candidate with the full end-to-end run, launch |
 | Later | After Gate 3 | | Paid packs or paid cosmetics, only if the store model calls for it |
-
-Ideas that later split further (0.5.3 and 0.6.0 hold several features) get split when their plan is written, with BC's okay.
 
 New ideas go to the backlog below. This order changes only when BC says so.
 
+## Parked (BC, 2026-11-29, 9:08 AM: "Park all seven")
+
+Kept, not scheduled. Nothing is deleted.
+
+- Weigh scale (the 0.5.6 gear compare covers it)
+- Echo
+- Reserve slot
+- Elite marks (stances cover it)
+- Card etching
+- Gear sets (kin bonuses cover it)
+- Multi-monster fights before 1.0
+
 ## Now
+
+- 0.5.4 shipped 2026-12-01. Next: 0.5.5 Fight screen fixes, then BC's Gate 1 (10 runs), then P34 the map in the new look and the map art check (`art_src/nb_pro/new_look/`: map_banner2 and room_glows2 not checked yet).
+- BC, 2026-11-30: every build BC tests is a numbered release on the game page and the Shelf card, browser and APK, until the store launch. No previews.
+- Open look question for BC: on a 4:3 tablet held sideways the damage plate covers the lower half of the middle cards (P36b).
+- Small items from 0.5.4 (BC decides):
+  - Spamming A after a kill passes the gear drop with Equip focused.
+  - The Discard pill shows a suit icon in the first fight only.
+  - Sideways, the 5th picked card is partly under the next card.
+  - Upright map: the boss rule line sits under the score plate.
+  - The bottom right 6 reads like a 9 at a glance.
+  - The map plate shows BEST.
+  - A `"v": 99` save gives no message on screen.
+  - Large text at 1920x1080: Discard over Sort.
+  - 72 MB of card textures: check on Android or move to VRAM compression.
+  - `parts.json` rectangles are copied as constants in play.gd.
+  - Phone upright: the orb's number reaches past the red glass at 16 px. Two portrait floors pass by a hair (0.502, 0.307).
+  - Redraw only what pulses on the fight screen (G6.20 follow-up, not profiled).
+  - `_draw_card_bone` makes a StyleBoxFlat every frame (old code).
+- Kit item for `common/`: the title key hint sits over the altar cards (title_screen.gd).
 
 - BC plays 0.4.6 for the fun check (Gate 1): 10 full runs. After each run, tap Copy run summary and paste it in chat with three answers: where it dragged, where it felt unfair, whether you wanted another run right away. Gate 1 passes if you would start an 11th.
 - 0.4.7 shipped 2026-11-28 without the 10 run notes (BC: "move on to the next release"). The fun check notes still feed 0.5.x.
@@ -130,6 +166,19 @@ New ideas go to the backlog below. This order changes only when BC says so.
 - Betting, chips or a casino look.
 
 ## Decisions from BC
+
+- 2026-11-29, 11:29 AM, the new look v3 page (https://bclark10121-cloud.github.io/bc-decisions/2026-11-29-grave-odds-new-look-v3/), all 6 picked: "Grave Odds new look v3: Version 3 as the build target: A, Yes, build version 3. Play Hand button: A, Dark with a gold rim, both ways. Number cards: direction for the first samples: C, A blend: your frame and gems, a calmer pane, a bolder rank. Face cards beside the new number cards: A, Current face art, moved into the new frame. Corner plate size: A, Large plate, as on your new cards. What to build first: A, The fight screen in the version 3 look, both ways."
+
+- 2026-11-29, 11:20 AM: "lets end all current tests since we are changing the ui anyway". Then, on a question card: "Skip the release". 0.5.3 is a preview drop only. Live stays 0.5.2.
+- 2026-11-29, 11:08 AM: controller badges "need to match the look and location of the how horizontal displays them" (version 3 mock-ups): a small badge on the edge of its own button, both orientations.
+- 2026-11-29, 11:03 AM: version 3 UI mock-ups, the newest target (`art_src/reference/ui_target/`).
+- 2026-11-29, 10:42 AM: "yes agents, skip review and players on 5.3" (helper agents okayed. The fresh review G7.14 and the fake players G7.15 skipped for 0.5.3 only).
+
+- 2026-11-29, 10:00 AM, the 0.5.3 Shelf picture page (https://bclark10121-cloud.github.io/bc-decisions/2026-11-29-grave-odds-0-5-3-shelf-picture/): "Game Shelf card picture: Chapel Ghoul, a Flush picked." The 0.5.3 card uses `fight_1920x1080_normal` from web_side at 960 x 540.
+- 2026-11-29, 9:56 AM: "I think i like the current face cards better than the new ones I just added, but I dont like the current number cards. Its kind of hard to read the current ones". Card pictures in `art_src/reference/card_target/`. A card decision page follows 0.5.3.
+- 2026-11-29, 9:30 AM: version 2 UI mock-ups ("this is the horizontal and vertical design UI I want to build today"), then 9:31 AM: "Discuss after this release finishes". In `art_src/reference/ui_target/`.
+
+- 2026-11-29, 9:08 AM, the plan and new look page (https://bclark10121-cloud.github.io/bc-decisions/2026-11-29-grave-odds-plan-and-new-look/), all 15 picked: "Grave Odds plan and new look: Release order after 0.5.3: A, New look first. 0.5.3 Sideways pass: A, Ship it as built. Monster portrait sideways in 0.5.3: A, Keep as built. Gear and charms in a fight: B, Scroll with names where there is room. Damage preview: C, Both. Your health: A, Orb only. The hand, held upright: A, Fanned arc. Art model for the new look: A, Nano Banana Pro. Earned unlocks (needs your override of G4.20): A, Charms and difficulty are earned. Run length target: A, 15 to 20 minutes. One deck tool: the Pyre: A, Merge them into the Pyre. Sins and Virtues: A, Their own cards, as you picked. Card packs: A, A prize on the spoils screen. Park seven ideas: A, Park all seven. Your 10-run fun check (Gate 1): A, After the next playable release."
 
 - 2026-11-25, 6:35 to 6:40 PM, first notes from play on his laptop: "The enemy needs to be able attack" and "There needs to be cards and trinkets that are defensive". He wants health and defense, not a score target, to decide a run ("a difference maker"). Question card picks: cards defend by "Suits have jobs" (Spades hit harder, Clubs block, Hearts heal, Diamonds pay gold) and Candlelight threat "A light sting" (about double today). 0.5.0 becomes "Blows and wards": `PLAN_0.5.0.md`.
 - 2026-11-25, 6:37 PM, with a photo: "The cards needs to be bigger, need options to change size of cards to scale better on different screen sizes". In 0.4.6 as piece P5: bigger cards by default and a Card size setting.
