@@ -201,6 +201,7 @@ Kept, not scheduled. Nothing is deleted.
 
 ## Decisions from BC
 
+- 2026-12-05: Thorned Crown stays at x1.75 Fury for 3 health a hand (BC: "Keep x1.75"), after 0.5.13 shipped it there.
 - 2026-12-03: after the P54b retune, the five guard and heal charms that only got better bot judgment stay as they are (BC: "Keep as they are").
 
 - 2026-12-03: on the P54 sims readout BC picked all three recommendations. Buff the guard and heal charms and Collection Plate in one retune pass (rule benders and Coffin Nails stay). Ease floor 1 only, so Midnight floor 1 clears about 80 percent. Fights shorter than 4 hands wait for 0.5.15. Full text in `PLAN_0.5.12.md`.
