@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-12-06 (0.5.15 ring fix released. Next: 0.5.16 One look). BC decides the order. Plan: `ideas/n65/PLAN.md` in game-studio.
+Updated 2026-12-08 (end to end review before Google Play, new release order from 0.5.17. Next: finish 0.5.16). BC approved this order 2026-12-08. Review: `docs/reviews/2026-12-08_play_readiness_review.md`.
 
 ## Done
+
+- 0.5.16 (2026-12-08): One look 1. Spoils, gear drops and the gear popup show big item cards with a compare. Extra A presses after a take no longer walk into a room. The focused card's picture and glow stay inside its frame.
 
 - 0.5.15 (2026-12-06): a teaching ring in the fanned hand wraps only the part of its card you can see (BC: "Yes, fix it now").
 
@@ -68,18 +70,28 @@ BC, 2026-11-29, 9:08 AM: "Release order after 0.5.3: A, New look first". Page: h
 | 10f | 0.5.13 Difficulty | Light | Split (BC, 2026-12-04: "Yes, split"): the difficulty half. Plan `PLAN_0.5.13.md`. The guided first fight, tips shown once and the best hand hint for new players move to 0.5.14 Teaching. Was: Source: docs/reviews/2026-12-01_launch_review.md, BC, 2026-12-01: "go with your suggestions and update the backlog order". A guided first fight on Candlelight (make a pair, play, the damage math, read the move row), tips shown once. Best hand hint on for new players, hand name and damage shown before Play. Candlelight losable: the good bot wins 65 to 80 percent. Dusk 35 to 50, Midnight 10 to 25. Midnight plays differently (fewer discards, stances from fight 1, less rest healing). A middle bot with its own bands, 200 sim runs per band. Drop the dead strike_scale table. Fix Grave Bell (used up when Clubs blocked it all), Death's Hourglass text, Thorned Crown, Tallow Candle and Matched Set. The difficulty screen explains each level. Difficulty curve: BC, 2026-12-01: "difficulty should get harder with each level, so easy should be very easy at first and get slightly harder each level and the bonus cards and charms offset the difficultly. this applies to each difficultly level". Every difficulty starts gentle on floor 1 and rises a step each floor (and each fight within a floor), so a player with average picks feels the same pressure all run: the gear, charms and rites you gain are meant to keep pace with the rise. Candlelight floor 1 very easy. Sims check win rate per floor, not only per run, on each difficulty |
 | 10f2 | 0.5.14 Teaching | Light | Shipped 2026-12-06 (P65 to P69, plan `PLAN_0.5.14.md`). Split from 0.5.13 (BC, 2026-12-04). A guided first fight on Candlelight (make a pair, play, the damage math, read the move row), tips shown once, best hand hint on for new players. Tuned on 0.5.13's numbers. The hand name and damage before Play already show (the damage plate) |
 | 10f3 | 0.5.15 Ring fix | Light | Shipped 2026-12-06 (P70). BC, 2026-12-06: "Yes, fix it now", on the fake player's should fix from 0.5.14: a teaching ring ran onto the next fanned card. Offered as 0.5.14.1, shipped as 0.5.15 because G6.11 asks for three part versions. One look, Every hand a bet and The grind each moved down one number |
-| 10e | 0.5.16 One look (town and spoils) | | Built in the new look. Spoils screen with Take one prize (better prizes plus gold), Tallowgate stall tabs, the rest alcove, the shrine and the treasure room, Chapel burn. Plan: `PLAN_0.5.3.md`. Branches `gh053-p20` (rules, off) and `gh053-p25` (art). The charm strips (P24) are replaced by the scroll. From the launch review: one theme for every screen (the fight screen's stone and gold), item cards with icons, rarity frames and a compare, the town as a painted square, the difficulty screen and the Menu and Help in the same frame, one health bar style, a strong focus style for the controller. Check which theme the APK ships (BC's phone showed bright purple). Space audit: 0.5.13 reskins layouts that 0.5.10 already sized to the screen. The gear popup becomes a large item card with the compare side by side. Kit Settings, Records and title buttons at 48 dp need a kit change and BC's yes |
-| 11 | 0.5.17 Every hand a bet | | Fights of about 4 hands, discards and the late ramp retuned, stances from fight 3, a trigger mark on the monster health bar, harder rows 2 and 4. Bot runs set the numbers. From the launch review: discards as a per-floor pool so discard or play is a real choice, and fights on floors 2 and 3 less of a coin flip (more chances to fix a bad draw) |
-| 12 | Builds (folded into 0.5.12, BC 2026-12-02) | | Five archetypes (Pair Cult, Suit Devotion, Martyr, Hoard, Ashen): about 10 new charms keyed to hand types, suits, gold and discards, charms that grow in a run, kin bonuses, one boss rule per archetype, per-charm win rates in the sim readout |
-| 13 | 0.5.18 The grind | | Midnight opens after a Dusk win, Ember Rungs 1 to 4, the Reliquary, charm unlocks: start with 12, unlock 8 from goals (override 9, G4.20). Midnight is earned by a Dusk win (launch review, BC's yes) |
-| 14 | 0.6.0 Deck and marks | | The Pyre (one tool for Chapel burn, Culling Fire and the Purge shrine: burn or copy a card, cleanse cursed cards). Sins and Virtues as their own cards played in the hand, the one card-modifier system: card marks fold into them and the three Virtues that repeat suit jobs get new jobs. Card packs (Votive, Reliquary, Sepulchre) as a Take one prize opened on the spoils screen, with the opening animation. Cursed cards, Tithe box. From the launch review: more monsters (5 or 6 per floor, 2 rotating bosses per floor), merge the four ways a monster soaks damage into two, map choices (treasure, rest and elite can trade places), daily seed and run recap pulled forward |
-| 15 | 0.6.1 Balance | | 1,000 bot runs, the run length target of 15 to 20 minutes (BC, 2026-11-29. Was 25 to 35), BC's 10-run recheck |
-| 16 | 0.7.0 to 0.7.1 | Milestone at 0.7.1 | Ember Rungs 5 to 8, run recap, daily seed, story events with light lore, tutorial. First closed test moved earlier, see the store track row |
-| Store | Store track | Runs in parallel | From the launch review. Play account: personal, already made (BC, 2026-12-01: "personal play account, i already created it"), so production needs the 14 day closed test with 12 or more testers opted in. Week 1: BC confirms the package id. Claude builds the store build (AAB, target API 36, 16 KB pages, debug and test hooks stripped, native symbols). Week 2: first upload to internal testing, privacy page, Data safety (no data collected), IARC answers (no gambling, expect Teen or PEGI 12), audience 13 and up, listing text. Week 3: the 14 day closed test with 15 to 20 testers, no need to wait for 1.0. Weeks 5 to 6: production access. Price: premium about $4.99 proposed (Gate 3). In-game Credits, review prompt after a won run, listing translations, name check |
-| 17 | 0.8.0 to 0.9.1 | Milestone at 0.9.1 | Second and third decks, rival bosses, floors 4 and 5, trials, Quick Delve, status effects (Burn, Frost, Rust, Hex), Dread powers, wager doors, map keys, Familiar card, drag to reorder, button mapper upgrade. Each gets placed when its plan is written |
-| 18 | 0.9.2 Phone pass | Milestone | What the new look leaves: touch and controller layouts as token sets, better animated start screen, one-hand portrait, foldables, Retroid, color-blind suits |
-| 19 | 0.9.3 to 1.0 | Milestone | Store candidate, release candidate with the full end-to-end run, launch |
-| Later | After Gate 3 | | Paid packs or paid cosmetics, only if the store model calls for it |
+| 10e | 0.5.16 One look 1: Spoils and item cards | Light | BC, 2026-12-06: "Three releases" for One look. Spoils and the gear popup as big item cards with a compare. Held 2026-12-07 for a browser tab crash. Shipped 2026-12-08: P73 found no crash cause (no leak, likely PC load) and added a pile-up check, P74 extra A presses after a take, P75 the focused medallion inside its frame. Gate 1 runs on this build |
+
+New order from here (BC, 2026-12-08: "update the upcoming list of releases", after the end to end review `docs/reviews/2026-12-08_play_readiness_review.md`). The store track now runs inside the release order, so the 14 day closed test starts as early as it can. Lean scope for 1.0 until BC picks at Gate 2.
+
+| # | Release | Type | What's in it |
+|---|---|---|---|
+| 20 | Gate 1 | | BC's 10-run fun check on 0.5.16, with run summaries. Gives the first human run times. Its notes feed Every hand a bet |
+| 21 | 0.5.17 Phone safety | Light | Before testers install it. VRAM compression for card, ui, bg and monster art, monster and hall art at display size, warm only the first screen, monster art loaded in the background from the map. Commit the art `.import` files. A reload during the losing count shows the end screen. Android back on the title quits. Audio pauses in the background. Cached StyleBoxes in `_draw_back` and `_draw_card_bone`. A 20 minute Android device script (pause, resume, rotate mid fight, back key, audio) run on BC's phone |
+| 22 | 0.5.18 One look 2: Tallowgate | Light | Tallowgate as stall tabs with big picture cards in the full-screen stone look, Go deeper pinned with a Y shortcut, the Chapel's six lowest cards as real cards. Spoils gets the same stone look and title plate. The purple panel on BC's phone |
+| 23 | 0.5.19 One look 3: every other screen | Light | The map in the new look (P34), rest alcove, shrine, treasure, run end, Menu, Help, difficulty, Codex, Settings frame. One focus style for the controller. 48 dp targets and 22 px body text where the game owns the screen (kit buttons need BC's yes) |
+| 24 | 0.5.20 Store build | Milestone | Needs BC's S1 picks (studio name, package id, key path) and the Gate 3 price. Gradle on, AAB export, Play App Signing, a store mode with no debug gate or test hooks (G5.9), `check_build.py --production` passing, Credits screen (kit S3, BC's yes), AI art and title video in CREDITS.md, a current save sample. First upload to internal testing, installed on BC's phone. Listing draft, privacy page, Data safety, IARC, audience 13 and up. The closed test opens on this build: 12 or more testers opted in for 14 days |
+| 25 | 0.6.0 Every hand a bet | Light | A discard pool per floor so discard or play is a real choice, fights of about 4 hands, the late ramp, stances from fight 3, a trigger mark on the monster health bar, fairer floors 2 and 3. Teaching holes: the opening hand pinned to a plain Pair, a one-card player can still win the guided fight, the guide comes back after an abandoned run. Gate 1 notes first |
+| 26 | 0.6.1 The grind | Light | Midnight opens after a Dusk win, Ember Rungs 1 to 4, the Reliquary, charm unlocks: start with 12, unlock the rest from goals (override 9, G4.20). The Codex as a list |
+| 27 | 0.6.2 Bosses and monsters | Milestone | Two rotating bosses per floor (the Rust Abbot, the Magpie Queen, the Leech Count from Later), 5 monsters per floor, the four ways a monster soaks damage merged into two. Art on Nano Banana Pro |
+| 28 | 0.6.3 Daily run and recap | Light | A daily seed everyone gets the same, with a share code. The run recap at the end of a run |
+| 29 | 0.6.4 Deck and marks | Light | The Pyre (burn, copy, cleanse), Sins and Virtues as their own cards, card packs as a Take one prize, cursed cards, Tithe box |
+| 30 | 0.6.5 Balance | Light | 1,000 bot runs per difficulty, the run length target of 15 to 20 minutes, BC's 10-run recheck. Gate 2 lands near here: tester return rates pick lean or full scope |
+| 31 | 0.7.0 Tablets and foldables | Milestone | Tablet and foldable layouts both ways (from 0.9.2 Phone pass), so the store shows real tablet screenshots |
+| 32 | 0.7.1 Store candidate | Milestone | Listing text, phone and tablet screenshots, feature graphic 1024 x 500, a 30 second clip, name check done, closed test fixes. Play Billing only if Gate 3 picks free start with an unlock |
+| 33 | 0.7.2 Release candidate | Milestone | Full end-to-end run (G7.9) on the device list (G7.10), tester fixes, the production access form |
+| 34 | 1.0.0 Launch | Milestone | Live on Google Play and itch.io |
+| Later | After launch (lean) | | 1.1 and on: second and third decks, floors 4 and 5 (Deeper after a Midnight win), rival bosses, trials, Quick Delve, status effects, Dread powers, wager doors, map keys, Familiar card, button mapper upgrade, one-hand portrait, Retroid, color-blind suits, a `play.gd` split (card drawing and win effects). Paid packs or cosmetics only if the store model calls for it |
 
 New ideas go to the backlog below. This order changes only when BC says so.
 
@@ -96,6 +108,12 @@ Kept, not scheduled. Nothing is deleted.
 - Multi-monster fights before 1.0
 
 ## Now
+
+- 0.5.16 shipped 2026-12-08. Known items:
+  - Card body text is 20 px. G5.26 asks for 22 px at 1280x720 Normal.
+  - web_day_one's timing checks (Reduce motion flames, strike health bar flash, X starts the count) fail when the PC is busy. Make them wait on game state, not time.
+  - Every Grave Odds browser test uses port 8793. A second test started at the same time loads the first one's build. Give each test its own port or stop when the port is taken.
+  - The web_day_one tab crash of 2026-12-07 never came back. If it does, note the step, the PC load and the build folder.
 
 - 0.5.12 shipped 2026-12-04. Known items (BC decides):
   - The Curio Stall scrolls at 844x390.
@@ -216,6 +234,7 @@ Kept, not scheduled. Nothing is deleted.
 
 ## Decisions from BC
 
+- 2026-12-08: "Approve the order", on the new release order from the end to end review (`docs/reviews/2026-12-08_play_readiness_review.md`). 0.5.17 Phone safety, 0.5.18 and 0.5.19 One look, 0.5.20 Store build opens the closed test, then 0.6.0 to 0.7.2 and 1.0. Lean scope until Gate 2. Still open: Gate 1, S1 picks, the Gate 3 price, testers, the kit changes and the roadmap file.
 - 2026-12-06: the open calls from 0.5.13, answered on four question cards. Death's Hourglass ends with "Strikes only." in place of "It does not stop the toll." (BC: "Clearer Hourglass"). Grave Bell and Grave Hunger keep their texts. The middle bot bands stay at 20 to 50, 8 to 25 and 0 to 10 percent (BC: "Keep the bands"). Midnight past floor 1 stays as it is until Every hand a bet retunes fights (BC: "Keep for now"). The Lantern of Hours and Bone Saint texts, the verb "Smashes" and the 1.35 s monster turn stay (BC: "Keep all four").
 - 2026-12-05: Thorned Crown stays at x1.75 Fury for 3 health a hand (BC: "Keep x1.75"), after 0.5.13 shipped it there.
 - 2026-12-03: after the P54b retune, the five guard and heal charms that only got better bot judgment stay as they are (BC: "Keep as they are").
