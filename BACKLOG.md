@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-12-08 (end to end review before Google Play, new release order from 0.5.17. Next: finish 0.5.16). BC approved this order 2026-12-08. Review: `docs/reviews/2026-12-08_play_readiness_review.md`.
+Updated 2026-12-10 (0.5.17 Phone safety shipped. Next: Gate 1, then 0.5.18). BC approved this order 2026-12-08. Review: `docs/reviews/2026-12-08_play_readiness_review.md`.
 
 ## Done
+
+- 0.5.17 (2026-12-10): Phone safety. Compressed art (Basis Universal, 4x4 block sized), art at display size, only the first screen loads at start, the rest in the background. A reload during the count shows the end screen once. Android back on the title quits. Sound pauses in the background. Cached card styles. The art `.import` files in git. `docs/android_device_test.md` for BC's phone.
 
 - 0.5.16 (2026-12-08): One look 1. Spoils, gear drops and the gear popup show big item cards with a compare. Extra A presses after a take no longer walk into a room. The focused card's picture and glow stay inside its frame.
 
@@ -77,7 +79,7 @@ New order from here (BC, 2026-12-08: "update the upcoming list of releases", aft
 | # | Release | Type | What's in it |
 |---|---|---|---|
 | 20 | Gate 1 | | BC's 10-run fun check on 0.5.16, with run summaries. Gives the first human run times. Its notes feed Every hand a bet |
-| 21 | 0.5.17 Phone safety | Light | Before testers install it. VRAM compression for card, ui, bg and monster art, monster and hall art at display size, warm only the first screen, monster art loaded in the background from the map. Commit the art `.import` files. A reload during the losing count shows the end screen. Android back on the title quits. Audio pauses in the background. Cached StyleBoxes in `_draw_back` and `_draw_card_bone`. A 20 minute Android device script (pause, resume, rotate mid fight, back key, audio) run on BC's phone |
+| 21 | 0.5.17 Phone safety (shipped 2026-12-10) | Light | Before testers install it. VRAM compression for card, ui, bg and monster art, monster and hall art at display size, warm only the first screen, monster art loaded in the background from the map. Commit the art `.import` files. A reload during the losing count shows the end screen. Android back on the title quits. Audio pauses in the background. Cached StyleBoxes in `_draw_back` and `_draw_card_bone`. A 20 minute Android device script (pause, resume, rotate mid fight, back key, audio) run on BC's phone |
 | 22 | 0.5.18 One look 2: Tallowgate | Light | Tallowgate as stall tabs with big picture cards in the full-screen stone look, Go deeper pinned with a Y shortcut, the Chapel's six lowest cards as real cards. Spoils gets the same stone look and title plate. The purple panel on BC's phone |
 | 23 | 0.5.19 One look 3: every other screen | Light | The map in the new look (P34), rest alcove, shrine, treasure, run end, Menu, Help, difficulty, Codex, Settings frame. One focus style for the controller. 48 dp targets and 22 px body text where the game owns the screen (kit buttons need BC's yes) |
 | 24 | 0.5.20 Store build | Milestone | Needs BC's S1 picks (studio name, package id, key path) and the Gate 3 price. Gradle on, AAB export, Play App Signing, a store mode with no debug gate or test hooks (G5.9), `check_build.py --production` passing, Credits screen (kit S3, BC's yes), AI art and title video in CREDITS.md, a current save sample. First upload to internal testing, installed on BC's phone. Listing draft, privacy page, Data safety, IARC, audience 13 and up. The closed test opens on this build: 12 or more testers opted in for 14 days |
@@ -108,6 +110,17 @@ Kept, not scheduled. Nothing is deleted.
 - Multi-monster fights before 1.0
 
 ## Now
+
+- 0.5.17 shipped 2026-12-10. Known items:
+  - BC runs `docs/android_device_test.md` on his phone (back key, home, turn, sound, a real GPU).
+  - GUIDE check runs past 90 minutes on this PC after its first 4 ok lines (0.5.16 too). Find the slow part or split it.
+  - The APK is just under GitHub's 100 MB file limit (101.2 MB with the Tallowgate art, which 0.5.17 leaves out of the export). Before 0.5.18: shrink the title videos (13.6 MB) or ship the APK on a GitHub release.
+  - Effect art (art/fx) is not compressed.
+  - A continued run that opens straight into a fight loads its art at once (short stall).
+  - Basis loads about twice as slowly as plain VRAM files. The background loading hides it.
+  - The frame, HUD plate, tag and damage plate size constants in play.gd name sizes 1 px off the new art. Match them when the screens change in 0.5.18 or 0.5.19.
+  - One browser run logged one `glBlitFramebuffer` feedback line under SwiftShader. Watch for it.
+  - One headless P76 run in five logged `Parameter "t" is null` (texture_2d_initialize). Not seen in six runs since P79. Watch for it on the phone.
 
 - 0.5.16 shipped 2026-12-08. Known items:
   - Card body text is 20 px. G5.26 asks for 22 px at 1280x720 Normal.
