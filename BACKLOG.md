@@ -1,8 +1,10 @@
 # Grave Odds (was Gravehand): backlog
 
-Updated 2026-12-10 (0.5.17 Phone safety shipped. Next: Gate 1, then 0.5.18). BC approved this order 2026-12-08. Review: `docs/reviews/2026-12-08_play_readiness_review.md`.
+Updated 2026-12-11 (0.5.18 One look 2: Tallowgate shipped. Next: Gate 1, then 0.5.19). BC approved this order 2026-12-08. Review: `docs/reviews/2026-12-08_play_readiness_review.md`.
 
 ## Done
+
+- 0.5.18 (2026-12-11): One look 2. Tallowgate is one screen with four stall tabs (LB and RB), Go deeper pinned with Y, gear and charm item cards with prices, the Chapel's six lowest cards as real cards with a two press burn. Tallowgate and Spoils wear the painted stone frame and title plate. A tight Smith card opens its full card with Buy and Back. Title videos 13.7 MB down to 5.4 MB, the Tallowgate art back in the build.
 
 - 0.5.17 (2026-12-10): Phone safety. Compressed art (Basis Universal, 4x4 block sized), art at display size, only the first screen loads at start, the rest in the background. A reload during the count shows the end screen once. Android back on the title quits. Sound pauses in the background. Cached card styles. The art `.import` files in git. `docs/android_device_test.md` for BC's phone.
 
@@ -80,7 +82,7 @@ New order from here (BC, 2026-12-08: "update the upcoming list of releases", aft
 |---|---|---|---|
 | 20 | Gate 1 | | BC's 10-run fun check on 0.5.16, with run summaries. Gives the first human run times. Its notes feed Every hand a bet |
 | 21 | 0.5.17 Phone safety (shipped 2026-12-10) | Light | Before testers install it. VRAM compression for card, ui, bg and monster art, monster and hall art at display size, warm only the first screen, monster art loaded in the background from the map. Commit the art `.import` files. A reload during the losing count shows the end screen. Android back on the title quits. Audio pauses in the background. Cached StyleBoxes in `_draw_back` and `_draw_card_bone`. A 20 minute Android device script (pause, resume, rotate mid fight, back key, audio) run on BC's phone |
-| 22 | 0.5.18 One look 2: Tallowgate | Light | Tallowgate as stall tabs with big picture cards in the full-screen stone look, Go deeper pinned with a Y shortcut, the Chapel's six lowest cards as real cards. Spoils gets the same stone look and title plate. The purple panel on BC's phone |
+| 22 | 0.5.18 One look 2: Tallowgate | Light | Shipped 2026-12-11 (P80 stone art and APK size, P81 tabs and stone sheet, P82 Chapel cards). Tallowgate as stall tabs with big picture cards in the full-screen stone look, Go deeper pinned with a Y shortcut, the Chapel's six lowest cards as real cards. Spoils gets the same stone look and title plate. The purple panel on BC's phone |
 | 23 | 0.5.19 One look 3: every other screen | Light | The map in the new look (P34), rest alcove, shrine, treasure, run end, Menu, Help, difficulty, Codex, Settings frame. One focus style for the controller. 48 dp targets and 22 px body text where the game owns the screen (kit buttons need BC's yes) |
 | 24 | 0.5.20 Store build | Milestone | Needs BC's S1 picks (studio name, package id, key path) and the Gate 3 price. Gradle on, AAB export, Play App Signing, a store mode with no debug gate or test hooks (G5.9), `check_build.py --production` passing, Credits screen (kit S3, BC's yes), AI art and title video in CREDITS.md, a current save sample. First upload to internal testing, installed on BC's phone. Listing draft, privacy page, Data safety, IARC, audience 13 and up. The closed test opens on this build: 12 or more testers opted in for 14 days |
 | 25 | 0.6.0 Every hand a bet | Light | A discard pool per floor so discard or play is a real choice, fights of about 4 hands, the late ramp, stances from fight 3, a trigger mark on the monster health bar, fairer floors 2 and 3. Teaching holes: the opening hand pinned to a plain Pair, a one-card player can still win the guided fight, the guide comes back after an abandoned run. Gate 1 notes first |
@@ -111,10 +113,26 @@ Kept, not scheduled. Nothing is deleted.
 
 ## Now
 
+- 0.5.18 shipped 2026-12-11. Known items:
+  - The Curio Stall and the Chapel still scroll their middle on small phones (844x390, 412x915, 540x960) with Text size Normal. With Large text most tabs scroll on phones. Give the charm and rite cards a tight mode like the Smith's, or a shorter held row.
+  - At 844x390 the Curio Stall's head takes two rows ("Tallowgate: The Curio Stall" is long), so the head height changes between tabs.
+  - Tight Smith cards cut lines with "..." and "(+N more)". A press opens the full card. Watch whether BC finds the extra press annoying.
+  - The other panels (rest, shrine, Menu, run end, Choose a charm, Charms and gear, the gear popup) keep the old dark purple sheet until 0.5.19. Check the purple on BC's phone after 0.5.19.
+  - The item cards keep their dark glass face (`scripts/item_card.gd` falls back to `#1a1522` if the pane frame art is missing).
+  - Touch and mouse on the full card panel and a screen turn while it shows were not tested by a script.
+  - web_look at 1920x1080 alone fails "the name plates show the effect line under the name (0)" on 0.5.18 and on 0.5.17. Find out whether the test or the fight screen is wrong.
+  - At 844x390 the crate tiles in the foot row shrink their picture to almost nothing. Right from Restock does not reach Go deeper.
+  - The key caps 1, 2 and Q on the town badges are fixed and do not follow a remap.
+  - The Smith's cards go tight on big screens too (1280x720, 1920x1080). Let big screens shrink the cards a step first so the full text shows.
+  - P68 fails when it runs right after P67 (0.5.17 too). Likely a shared save file. Make each check clear its own saves.
+  - MUST FIX before the Store build (fake player, hacker, 0.5.18; old, the rules did not change): `Run.load_save` in `scripts/rules/run.gd` never checks `run.shop`. An edited save can (A) put a made-up item in the Smith with tier 0 and line levels of 99, which shows price 0 and buys for free, (B) set `shop` to `{}`, which throws "Invalid access to property or key 'items'" and leaves Tallowgate blank with no Go deeper, (C) put a made-up rite name in `shop.rites`, which throws in `_rite_tile` and `_card_rite`. Fix in the rules: on load, rebuild the shop with `_stock_town` when it is missing or any entry fails a check (item slot, tier 1 to 4, line ids and levels in range, known charm ids, known rite hands). Needs RULES and SAVES cases. Scratch saves: `game-studio-wt/gh518-player-hack/saves/`.
+  - Fake player notes: a mouse click on a dimmed Smith card does nothing but a touch tap opens the full card. A buy or burn followed by a reload within about 1 s is undone on Continue (nothing free or lost). Steady A presses still sell charms (two presses each) and burn cards one after another, because the focus moves to the next of its kind.
+  - The APK has room again: about 6 MB under GitHub's limit. The 64-bit engine takes 24.5 MB.
+
 - 0.5.17 shipped 2026-12-10. Known items:
   - BC runs `docs/android_device_test.md` on his phone (back key, home, turn, sound, a real GPU).
   - GUIDE check runs past 90 minutes on this PC after its first 4 ok lines (0.5.16 too). Find the slow part or split it.
-  - The APK is just under GitHub's 100 MB file limit (101.2 MB with the Tallowgate art, which 0.5.17 leaves out of the export). Before 0.5.18: shrink the title videos (13.6 MB) or ship the APK on a GitHub release.
+  - Done in 0.5.18: the title videos shrank to 5.4 MB and the Tallowgate art is back in the export.
   - Effect art (art/fx) is not compressed.
   - A continued run that opens straight into a fight loads its art at once (short stall).
   - Basis loads about twice as slowly as plain VRAM files. The background loading hides it.
