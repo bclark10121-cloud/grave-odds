@@ -4,6 +4,8 @@ Updated 2026-12-11 (0.5.18 One look 2: Tallowgate shipped. Next: Gate 1, then 0.
 
 ## Done
 
+- 0.6.5 (2026-12-18): Hands and discards. Each fight gives hands (Candlelight 6, Dusk 5, Midnight 4) and discards (4, 3, 2) that come back every fight. Out of hands with the monster standing loses the run ("Out of hands against the ..."). Four charms (Spare Wick, Grave Sieve, Last Light, Ember Purse) with unlock goals, the Wakeful Talisman line, monster and boss health retuned (good bot 74.0, 47.5, 23.5), the guided first fight gives 10 hands, the run end takes no press for 1.5 s. Save version 3. Runs saved before 0.6.5 keep their old rules and health.
+
 - 0.5.18 (2026-12-11): One look 2. Tallowgate is one screen with four stall tabs (LB and RB), Go deeper pinned with Y, gear and charm item cards with prices, the Chapel's six lowest cards as real cards with a two press burn. Tallowgate and Spoils wear the painted stone frame and title plate. A tight Smith card opens its full card with Buy and Back. Title videos 13.7 MB down to 5.4 MB, the Tallowgate art back in the build.
 
 - 0.5.17 (2026-12-10): Phone safety. Compressed art (Basis Universal, 4x4 block sized), art at display size, only the first screen loads at start, the rest in the background. A reload during the count shows the end screen once. Android back on the title quits. Sound pauses in the background. Cached card styles. The art `.import` files in git. `docs/android_device_test.md` for BC's phone.
@@ -92,7 +94,7 @@ New order from here (BC, 2026-12-08: "update the upcoming list of releases", aft
 | 28 | 0.6.4 Daily run and recap | Light | A daily seed everyone gets the same, with a share code. The run recap at the end of a run, on a new run end screen with a painted loss and win picture (BC, 2026-12-15). BC, 2026-12-16: "Yes, start 0.6.4", picked "Dusk for all", "One counted, replays free", "The start 20 for all" and run end art that "Follow[s] the opening" (all recommended). Pieces P124 daily run, P125 run end screen, P126 pictures. Plan: `PLAN_0.6.4.md` |
 | 28b | 0.6.5 Hands and discards | Light | BC, 2026-12-16: "when playing a round, i need to be able to see how many hands i have in the round. It needs to vary from easy, medium and hard. I also think that discards need to reset every round and not every entire level. It needs to be different easy, medium and hard. Both of these needs to be able to be enhanced with new cards and charms". BC picked "You lose the fight (Recommended)" when hands run out, "6, 5, 4 hands" a fight (Easy, Medium, Hard) with 4, 3 and 2 discards a fight, "Next, as 0.6.5 (Recommended)" and "Charms and gear now, cards later (Recommended)". The floor discard pool of 0.6.0 ends. Cards that add hands or discards come with Deck and marks. Plan: `PLAN_0.6.5.md` |
 | 29 | 0.6.6 Deck and marks | Light | The Pyre (burn, copy, cleanse), Sins and Virtues as their own cards, card packs as a Take one prize, cursed cards, Tithe box. Cards that add hands or discards (BC, 2026-12-16) |
-| 30 | 0.6.7 Balance | Light | 1,000 bot runs per difficulty, the run length target of 15 to 20 minutes (0.6.0 won runs take about 13 minutes at fights of about 4 hands, so the two targets pull against each other), Tallow Candle (0.6.0 bots win about 26 points more with it on Dusk), BC's 10-run recheck. Gate 2 lands near here: tester return rates pick lean or full scope |
+| 30 | 0.6.7 Balance | Light | 1,000 bot runs per difficulty, the run length target of 15 to 20 minutes (0.6.0 won runs take about 13 minutes at fights of about 4 hands, so the two targets pull against each other), Tallow Candle (0.6.0 bots win about 26 points more with it on Dusk), BC's 10-run recheck, Ember Rungs 3 and 4 under the hand limit (0.6.5 P129: every lost run ends by hands, so the rungs that only take health barely move the win rate: Rung 2 22.5, Rung 3 12.0, Rung 4 11.5. BC 2026-12-18: "Ship, fix in 0.6.7"), the start 20 charms winning more than all charms open (Candlelight 84.5 against 74.0). Gate 2 lands near here: tester return rates pick lean or full scope |
 | 31 | 0.7.0 Tablets and foldables | Milestone | Tablet and foldable layouts both ways (from 0.9.2 Phone pass), so the store shows real tablet screenshots |
 | 32 | 0.7.1 Store candidate | Milestone | Listing text, phone and tablet screenshots, feature graphic 1024 x 500, a 30 second clip, name check done, closed test fixes. Play Billing for the $4.99 unlock (Gate 3, BC 2026-12-13): one unlock bought once, restore purchase, offline play after purchase, internet permission in the store build only (G6.13 note of 2026-11-25). Design first: what the free start holds and what the unlock opens (a decision page for BC) |
 | 33 | 0.7.2 Release candidate | Milestone | Full end-to-end run (G7.9) on the device list (G7.10), tester fixes, the production access form |
@@ -114,6 +116,23 @@ Kept, not scheduled. Nothing is deleted.
 - Multi-monster fights before 1.0
 
 ## Now
+
+- 0.6.5 shipped 2026-12-18. Known items:
+  - Ember Rungs 3 and 4 barely change the win rate under the hand limit (Rung 2 22.5, Rung 3 12.0, Rung 4 11.5). The start 20 charms win more than all charms open (Candlelight 84.5 against 74.0). Both in 0.6.7 Balance (row 30, BC: "Ship, fix in 0.6.7").
+  - Every lost bot run ends by hands, so health deaths, strikes, rests and health gear matter little for the good bot (P129). A design call for 0.6.7: harder strikes or one more hand.
+  - A save that forges a floor pool above 0 or the old_rules mark loads as a run from before 0.6.5, with no hand limit and the 0.6.4 health. It cannot be told apart from a real old run (P135, accepted). A daily run edited that way does the same (hacker L3).
+  - A forged guide flag on a Candlelight run before its first fight still gives the guided fight (one easy fight, P135 accepted).
+  - A daily run can hold charms outside the start 20 when the slot has them open: `play.start` sets the open list from the slot before `load_save` (hacker L1, older than 0.6.5).
+  - A junk `fight_no` throws in `guide_fight`, `mon_floor`, `_stances_after`, `_roll_strike_at` and `trophy_drop`. Play goes on (hacker L2, older field). Part of the Store build's save loader item.
+  - A slot's `charms_open` is trusted once it has a finished run: an edited list opens all 53 (hacker L4, P101).
+  - `Run.valid()` throws a script error when `charms` is null or a bool. The save is refused, so nothing freezes (P135 note).
+  - A reload within about 3 s of a losing last hand brings the fight back from the last stored save, as with a health loss (speedrunner, browser save lag, known since 0.6.4).
+  - The map's test state reads `discards_left` 0 before the first fight (bridge only, speedrunner).
+  - A Gilt Talisman's Vigil line gave a fight "Discard (4)" while the slot plate did not name the line (speedrunner, look item).
+  - The last hand line wraps to a short second line ("lost.") at Text size Large upright (P136: a balanced wrap needs the shared `_wrap`).
+  - p68's loss check needs a Spade or Diamond in the opening deal (about 1 deal in 250 has none, P135 note).
+  - web_panels: the long Curio Stall tile at 2212x1670 cuts the Grave Bell text (from before 0.6.1).
+  - The web build is 99.4 MB, about 5.5 MB under GitHub's 100 MiB file limit.
 
 - 0.6.4 shipped 2026-12-17. Known items:
   - Editing or deleting the daily record on the device (the file, or the browser's local storage copy) gives a fake or a fresh counted try. A second browser profile gets its own try. A record kept on the device can always be edited (hacker, 0.6.4).
